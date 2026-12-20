@@ -1,5 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
+here=$(cd "$(dirname "$0")" && pwd)
+if [[ $here == */ci/* ]]; then here=$here/../..; fi
+grep -Fxq "$(dpkg-query -W -f='${Version}' libgpgme-dev)" "$here/tests/fixtures/versions.txt" || exit 1
+set -euo pipefail
 python3 - <<'PY'
 import ctypes
 import gpg
