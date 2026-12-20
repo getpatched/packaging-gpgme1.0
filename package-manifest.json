@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 3,
+  "project": {
+    "name": "GetPatched",
+    "repository": "getpatched/packaging-gpgme1.0",
+    "description": "GetPatched recipe for gpgme1.0"
+  },
+  "package": {
+    "description": "GnuPG Made Easy library and bindings",
+    "source": "gpgme1.0",
+    "upstreamProject": "GPGME",
+    "upstreamRepository": "https://github.com/gpg/gpgme",
+    "copyrightFile": "LICENSES/source-copyright"
+  },
+  "targets": [
+    {
+      "id": "ubuntu-focal-amd64",
+      "file": "targets/ubuntu/focal-amd64.json"
+    }
+  ],
+  "patchMetadata": "patches/metadata.json",
+  "regressionTests": {
+    "fixturesDirectory": "tests/fixtures",
+    "runner": "getpatched/platform:verification/regression.py"
+  },
+  "licensing": {
+    "publicContributionsSpdx": "MIT",
+    "publicContributionsLicenseFile": "LICENSE",
+    "fileLicenses": [],
+    "earlyBinaryLicenseId": null,
+    "earlyBinaryTermsFile": null,
+    "upstreamCopyrightFile": "LICENSES/upstream-COPYING",
+    "upstreamLicenses": "preserve"
+  }
+}

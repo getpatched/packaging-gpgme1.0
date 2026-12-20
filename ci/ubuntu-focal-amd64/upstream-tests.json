@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "suites": [
+    {
+      "command": [
+        "make",
+        "-C",
+        "build",
+        "-j1",
+        "check"
+      ],
+      "env": {
+        "QT_SELECT": "qt5",
+        "_PYTHON_HOST_PLATFORM": "linux-amd64"
+      },
+      "name": "make-check"
+    }
+  ]
+}

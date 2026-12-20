@@ -1,0 +1,72 @@
+{
+  "base": {
+    "architecture": "amd64",
+    "codename": "focal",
+    "distribution": "Ubuntu",
+    "release": "20.04",
+    "sourcePocket": "updates"
+  },
+  "binaryPackages": [
+    "libgpgme-dev",
+    "libgpgme11",
+    "libgpgmepp-dev",
+    "libgpgmepp-doc",
+    "libgpgmepp6",
+    "libqgpgme7",
+    "python3-gpg"
+  ],
+  "changelog": {
+    "date": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "distribution": "focal",
+    "maintainer": "GetPatched Maintainers <packages@getpatched.dev>",
+    "urgency": "medium"
+  },
+  "id": "ubuntu-focal-amd64",
+  "source": {
+    "descriptor": {
+      "bytes": 2923,
+      "name": "gpgme1.0_1.13.1-7ubuntu2.2.dsc",
+      "sha256": "9024e2bbff9e0e9572cd99f6a19f1b77021320805c9dd3170ff3859098f28e22",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.13.1-7ubuntu2.2.dsc"
+    },
+    "files": [
+      {
+        "bytes": 1759616,
+        "name": "gpgme1.0_1.13.1.orig.tar.bz2",
+        "role": "upstream-source",
+        "sha256": "c4e30b227682374c23cddc7fdb9324a99694d907e79242a25a4deeedb393be46",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.13.1.orig.tar.bz2"
+      },
+      {
+        "bytes": 488,
+        "name": "gpgme1.0_1.13.1.orig.tar.bz2.asc",
+        "role": "upstream-signature",
+        "sha256": "2759362727500bc9ddee86c6383b63bee0e230bd6159e63ea3cb48dc1de0f303",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.13.1.orig.tar.bz2.asc"
+      },
+      {
+        "bytes": 25348,
+        "name": "gpgme1.0_1.13.1-7ubuntu2.2.debian.tar.xz",
+        "role": "ubuntu-packaging",
+        "sha256": "73fbbd667273e79ce5923882fd67ca91a0d335f13c506f90b678107d619e7e00",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.13.1-7ubuntu2.2.debian.tar.xz"
+      }
+    ],
+    "format": "3.0 (quilt)",
+    "publication": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.13.1-7ubuntu2.2.dsc",
+    "publishedAt": "2023-10-14T06:34:03Z",
+    "signatureVerification": {
+      "note": "Descriptor and files matched operator pins. Generator does not verify archive or uploader signatures.",
+      "verified": false
+    },
+    "version": "1.13.1-7ubuntu2.2"
+  },
+  "schemaVersion": 2,
+  "supportedSourceVersions": [
+    "1.13.1-7ubuntu2.2"
+  ],
+  "packageVersion": "1.13.1-7ubuntu2.2+getpatched1",
+  "releaseSerial": 1,
+  "patches": [],
+  "status": "ci-baseline"
+}
