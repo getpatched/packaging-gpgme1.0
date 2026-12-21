@@ -13,7 +13,7 @@
       "file": "CVE-2026-129975.patch",
       "id": "CVE-2026-129975",
       "kind": "security",
-      "sha256": "00bfd968e8bf99d73f2db707d33372320b43aae29f4d4a441d9721251cb921ae",
+      "sha256": "6c38e4c19497f0e138144a777f9b35578668c2cff1732c58d5b837ba832dd760",
       "tests": [
         {
           "fixtures": [
