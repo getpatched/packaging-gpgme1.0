@@ -1,35 +1,40 @@
 {
-  "schemaVersion": 3,
-  "project": {
-    "name": "GetPatched",
-    "repository": "getpatched/packaging-gpgme1.0",
-    "description": "GetPatched recipe for gpgme1.0"
+  "licensing": {
+    "channelTermsFile": "LICENSES/GETPATCHED-CHANNEL-1.md",
+    "fileLicenses": [
+      {
+        "licenseFile": "LICENSES/upstream-COPYING",
+        "path": "patches/CVE-2026-129975.patch",
+        "spdx": "LGPL-2.1-or-later"
+      }
+    ],
+    "publicContributionsLicenseFile": "LICENSE",
+    "publicContributionsSpdx": "MIT",
+    "upstreamCopyrightFile": "LICENSES/upstream-COPYING",
+    "upstreamLicenses": "preserve"
   },
   "package": {
+    "copyrightFile": "LICENSES/source-copyright",
     "description": "GnuPG Made Easy library and bindings",
     "source": "gpgme1.0",
     "upstreamProject": "GPGME",
-    "upstreamRepository": "https://github.com/gpg/gpgme",
-    "copyrightFile": "LICENSES/source-copyright"
+    "upstreamRepository": "https://github.com/gpg/gpgme"
   },
-  "targets": [
-    {
-      "id": "ubuntu-focal-amd64",
-      "file": "targets/ubuntu/focal-amd64.json"
-    }
-  ],
   "patchMetadata": "patches/metadata.json",
+  "project": {
+    "description": "GetPatched recipe for gpgme1.0",
+    "name": "GetPatched",
+    "repository": "getpatched/packaging-gpgme1.0"
+  },
   "regressionTests": {
     "fixturesDirectory": "tests/fixtures",
     "runner": "getpatched/platform:verification/regression.py"
   },
-  "licensing": {
-    "publicContributionsSpdx": "MIT",
-    "publicContributionsLicenseFile": "LICENSE",
-    "fileLicenses": [],
-    "earlyBinaryLicenseId": null,
-    "earlyBinaryTermsFile": null,
-    "upstreamCopyrightFile": "LICENSES/upstream-COPYING",
-    "upstreamLicenses": "preserve"
-  }
+  "schemaVersion": 3,
+  "targets": [
+    {
+      "file": "targets/ubuntu/focal-amd64.json",
+      "id": "ubuntu-focal-amd64"
+    }
+  ]
 }

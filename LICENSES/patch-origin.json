@@ -1,0 +1,25 @@
+{
+  "archiveMember": "debian/patches/CVE-2026-129975.patch",
+  "archiveSha256": "51b85a2235a81510696557dda1b10689f81e058c7392c99eff2d237e07b7131c",
+  "commit": "14499348b966cd7b3d72afee15a5cd51cdd0a727",
+  "donor": "Ubuntu Jammy gpgme1.0 1.16.0-1.2ubuntu4.3",
+  "donorPatchSha256": "e1ab48b5dd00b909a368561c626b04300c7b46ef6ed7cb5a6a2d588840475ac7",
+  "donorResult": {
+    "src/engine-gpg.c": "19e3b136f053a796ee58183ae0510763c446bf98654a39b3a3dd27fb6d2bbf0f"
+  },
+  "expectedAfter": {
+    "src/engine-gpg.c": "f5ff3587ad3a10793b74727e6c61acfae2b2650818977293eed572975d57769d"
+  },
+  "expectedBefore": {
+    "src/engine-gpg.c": "f29c4f8d7001b63ad48fa6093aaf6c1fc3d7c4543792df4efb1288b76a934eea"
+  },
+  "fileLicense": {
+    "licenseFile": "LICENSES/upstream-COPYING",
+    "path": "patches/CVE-2026-129975.patch",
+    "spdx": "LGPL-2.1-or-later"
+  },
+  "noticeSha256": "90ee8096f0aacb41ddecc440fa1a8feb4507842336f31fa8c0558699dad1cc6b",
+  "patchSha256": "6c38e4c19497f0e138144a777f9b35578668c2cff1732c58d5b837ba832dd760",
+  "sourceArchive": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.16.0-1.2ubuntu4.3.debian.tar.xz",
+  "target": "1.13.1-7ubuntu2.2"
+}

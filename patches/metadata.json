@@ -1,5 +1,39 @@
 {
-  "schemaVersion": 3,
-  "status": "ci-baseline",
-  "patches": []
+  "patches": [
+    {
+      "appliesTo": [
+        {
+          "sourceVersion": "1.13.1-7ubuntu2.2",
+          "target": "ubuntu-focal-amd64"
+        }
+      ],
+      "cves": [
+        "CVE-2026-129975"
+      ],
+      "file": "CVE-2026-129975.patch",
+      "id": "CVE-2026-129975",
+      "kind": "security",
+      "sha256": "6c38e4c19497f0e138144a777f9b35578668c2cff1732c58d5b837ba832dd760",
+      "tests": [
+        {
+          "fixtures": [
+            {
+              "path": "tests/fixtures/versions.txt",
+              "sha256": "15c73fc900c8f67175c0eaea26c2f5b8d540d24d587cfcb8645e08e1c7d981d8"
+            }
+          ],
+          "id": "installed-version",
+          "runner": "ci/ubuntu-focal-amd64/smoke.sh"
+        }
+      ],
+      "title": "Fix Double Free in GPG Status Line Reading",
+      "upstream": {
+        "commit": "14499348b966cd7b3d72afee15a5cd51cdd0a727",
+        "repository": "https://github.com/gpg/gpgme",
+        "sha256": "51b85a2235a81510696557dda1b10689f81e058c7392c99eff2d237e07b7131c",
+        "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gpgme1.0/gpgme1.0_1.16.0-1.2ubuntu4.3.debian.tar.xz"
+      }
+    }
+  ],
+  "schemaVersion": 3
 }
