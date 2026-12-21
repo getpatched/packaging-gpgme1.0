@@ -16,13 +16,13 @@
     "python3-gpg"
   ],
   "changelog": {
-    "date": "Fri, 18 Dec 2026 00:00:00 +0000",
+    "date": "Mon, 21 Dec 2026 00:00:00 +0000",
     "distribution": "focal",
     "maintainer": "GetPatched Maintainers <packages@getpatched.dev>",
     "urgency": "medium"
   },
   "id": "ubuntu-focal-amd64",
-  "packageVersion": "1.13.1-7ubuntu2.2+getpatched2",
+  "packageVersion": "1.13.1-7ubuntu2.2+getpatched3",
   "patches": [
     "CVE-2026-129975"
   ],
@@ -37,7 +37,7 @@
     "termsFile": "LICENSES/GETPATCHED-CHANNEL-1.md",
     "termsSha256": "b1ae5a6d5114850bc45070b3b0013e3703680979b2bc3dbdd996e8b10989f5a5"
   },
-  "releaseSerial": 2,
+  "releaseSerial": 3,
   "schemaVersion": 2,
   "source": {
     "descriptor": {
